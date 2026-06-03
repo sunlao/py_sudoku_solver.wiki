@@ -10,15 +10,19 @@ This provides a working reference implementation demonstrating FIFO queue-based 
 - Initialize 
 - Cell Update
 - RBC Actor Status
-#### Additional Info
+#### Static information on startup
+- map of board cells
+- association between board cells, RBC sets and RBC Actors
+- association of RBC Actors with addresses (api endpoints)
+- association of Speciality Actors with addresses (api endpoints)
 ### RBC
 ![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/RBCActor.svg)
 #### Message Spec
 - Initialize 
 - Cell Update
-#### Additional Info
+#### Static information on startup
+- association of RBC set to shared cells with other RBC Actors
 ### Specialty
 ![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/SpecialtyActor.svg)
 #### Message Spec
 - Initialize
-#### Additional Info
