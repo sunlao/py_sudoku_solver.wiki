@@ -29,7 +29,7 @@ This provides a working reference implementation demonstrating FIFO queue-based 
 - Hidden Triple
 #### Static information on startup
 - association of RBC set to shared cells with other RBC Actors
-### Specialty
+### Board
 ![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/BoardActor.svg)
 #### Message Spec
 - Initialize
