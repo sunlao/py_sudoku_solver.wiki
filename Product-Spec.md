@@ -5,8 +5,8 @@ This provides a working reference implementation demonstrating FIFO queue-based 
 
 ## Actors
 ### Game
-The Game actor manages the game lifecycle and initializes RBC and Board actors.
 ![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/GameActor.svg)
+The Game actor manages the game lifecycle and initializes RBC and Board actors.
 #### Message Spec
 - Initialize 
 - Cell Update
