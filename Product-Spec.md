@@ -30,7 +30,7 @@ This provides a working reference implementation demonstrating FIFO queue-based 
 #### Static information on startup
 - association of RBC set to shared cells with other RBC Actors
 ### Specialty
-![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/SpecialtyActor.svg)
+![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/BoardActor.svg)
 #### Message Spec
 - Initialize
 #### Algorithms
