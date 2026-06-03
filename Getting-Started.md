@@ -40,7 +40,7 @@ pip install -r requirements.txt
 pip install -r requirements-test.txt
 ```
 
-Locally this repo uses a `.env` file. See [README](https://github.com/sunlao/astro_chat/blob/main/README.md) for more info.
+Locally this repo uses a `.env` file. See [README](https://github.com/sunlao/py_sudoku_solver/blob/main/README.md) for more info.
 
 ## System Environment Variables
 
