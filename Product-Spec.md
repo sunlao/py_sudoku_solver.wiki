@@ -6,7 +6,8 @@ This provides a working reference implementation demonstrating FIFO queue-based 
 ## Actors
 ### Game
 ![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/GameActor.svg)
-#### The Game actor manages the game lifecycle and initializes RBC and Board actors.
+#### Description
+The Game actor manages the game lifecycle and initializes RBC and Board actors.
 #### Message Spec
 - Initialize 
 - Cell Update
@@ -18,7 +19,8 @@ This provides a working reference implementation demonstrating FIFO queue-based 
 - association of Board Actor with address (api endpoint)
 ### RBC
 ![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/RBCActor.svg)
-#### The RBC actor manages one row, box, or column set.
+#### Description
+The RBC actor manages one row, box, or column set.
 #### Message Spec
 - Initialize 
 - Cell Update
@@ -33,7 +35,8 @@ This provides a working reference implementation demonstrating FIFO queue-based 
 - association of RBC set to shared cells with other RBC Actors
 ### Board
 ![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/BoardActor.svg)
-#### The Board actor manages the board and runs algorithms that require board-level visibility.
+#### Description
+The Board actor manages the board and runs algorithms that require board-level visibility.
 #### Message Spec
 - Initialize
 #### Algorithms
