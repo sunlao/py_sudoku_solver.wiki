@@ -14,7 +14,7 @@ This provides a working reference implementation demonstrating FIFO queue-based 
 - map of board cells
 - association between board cells, RBC sets and RBC Actors
 - association of RBC Actors with addresses (api endpoints)
-- association of Speciality Actors with addresses (api endpoints)
+- association of Board Actor with address (api endpoint)
 ### RBC
 ![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/RBCActor.svg)
 #### Message Spec
