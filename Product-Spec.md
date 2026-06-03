@@ -20,9 +20,30 @@ This provides a working reference implementation demonstrating FIFO queue-based 
 #### Message Spec
 - Initialize 
 - Cell Update
+#### Algorithms
+- Naked Single
+- Hidden Single
+- Naked Pair
+- Hidden Pair
+- Naked Triple
+- Hidden Triple
 #### Static information on startup
 - association of RBC set to shared cells with other RBC Actors
 ### Specialty
 ![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/SpecialtyActor.svg)
 #### Message Spec
 - Initialize
+#### Algorithms
+- X-Wing
+- Swordfish
+- Jellyfish
+- YWing
+- XYZ-Wing
+- Simple Coloring
+- Multi-Coloring
+- XY-Chain
+- Forcing Chains
+- Unique Rectangle
+- Pointing Pair / Pointing Triple
+- Box-Line Reduction
+
