@@ -9,10 +9,6 @@ This is an opinionated way to operationalize an actor. A pure actor needs the fo
 - Behaviors that define how messages are handled
 - Locally owned state that is exclusive to the actor
 
-In this RI, an actor is operationalized with an API service that makes the actor addressable. It also provides a workflow for observability and solves common operational concerns such as retry logic.
-
-Behaviors can change actor-owned state stored in Redis. When processing is complete, an actor can send messages to any actor, including itself.
-
 ## Actor Address
 
 - One API per unique message that takes a semantically defined and validated immutable data transport object (DTO).
