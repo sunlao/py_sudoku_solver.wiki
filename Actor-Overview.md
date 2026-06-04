@@ -1,6 +1,6 @@
 ![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/ActorOverview.svg)
 
-This is an opinionated way to operationalize an actor.
+## Overview This is an opinionated way to operationalize an actor.
 
 A pure actor needs the following:
 
