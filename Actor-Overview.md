@@ -38,14 +38,16 @@ Behaviors can change actor-owned state stored in Redis. When processing is compl
 
 - receives and validates DTO 
 - orchestrates behavior actions
-- orchestrates response
+- send response to handler
 
 ### Behavior
 
-Behaviors have the following allowed actions that are orchestrated by Controller as needed by the individual actor
+Behaviors allow the following actions that are orchestrated by Controller as needed by the individual actor
 
-- get static data
-- get actor state
-- set actor state
+- Get static data
+- Get actor state
+- Set actor state
 - Transform DTO
-- Execute API with DTO
+- Call API's to send DTO 
+  - May call API owned by Actor
+  - May call API owned by different Actor  
