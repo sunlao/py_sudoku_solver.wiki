@@ -13,4 +13,39 @@ In this RI, an actor is operationalized with an API service that makes the actor
 
 Behaviors can change actor-owned state stored in Redis. When processing is complete, an actor can send messages to any actor, including itself.
 
-## Adress
+## Actor Address
+
+- One API per unique message that takes a semantically defined and validated immutable data transport object (DTO).
+- puts message in the mailbox by enqueuing DTO onto queue
+- emits structured logs to observability service 
+
+## Mailbox
+
+- Async non blocking fifo message queue
+- DTO is enqueued by API   
+- DTO is dequeued by handler
+
+## Handler
+
+- Dequeues DTO from Mailbox
+- responsible for routing valid DTO's to appropriate task
+- manages retry logic for any failed task
+- emits structured logs to observability service 
+
+## Tasks
+
+### Controller 
+
+- receives and validates DTO 
+- orchestrates behavior actions
+- orchestrates response
+
+### Behavior
+
+Behaviors have the following allowed actions that are orchestrated by Controller as needed by the individual actor
+
+- get static data
+- get actor state
+- set actor state
+- Transform DTO
+- Execute API with DTO
