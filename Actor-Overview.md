@@ -11,22 +11,23 @@ This is an opinionated way to operationalize an actor. A pure actor needs the fo
 
 ## Actor Address
 
-- One API per unique message that takes a semantically defined and validated immutable data transport object (DTO).
-- puts message in the mailbox by enqueuing DTO onto queue
-- emits structured logs to observability service 
+- Each API belongs to exactly one actor
+- Exactly one API per unique message that takes a semantically defined and validated immutable data transport object (DTO).
+- API's puts messages in the mailbox by enqueuing a DTO onto the queue
+- The API emits structured logs to observability service 
 
 ## Mailbox
 
-- Async non blocking fifo message queue
-- DTO is enqueued by API   
-- DTO is dequeued by handler
+- A mailbox is operationalized by an Async non blocking fifo message queue
+- DTO's are enqueued by API   
+- DTO's are dequeued by handler
 
 ## Handler
 
-- Dequeues DTO from Mailbox
-- responsible for routing valid DTO's to appropriate task
-- manages retry logic for any failed task
-- emits structured logs to observability service 
+- Dequeue DTO's from Mailbox
+- Responsible for routing valid DTO's to appropriate task
+- Manages retry logic for any failed task
+- Emits structured logs to observability service 
 
 ## Tasks
 
@@ -34,7 +35,7 @@ This is an opinionated way to operationalize an actor. A pure actor needs the fo
 
 - receives and validates DTO 
 - orchestrates behavior actions
-- send response to handler
+- send behavior response to handler
 
 ### Behavior
 
@@ -46,7 +47,7 @@ Behaviors allow the following actions that are orchestrated by Controller as nee
 - Transform DTO
   - Receives and validates a DTO
   - Creates a new DTO
-- Call API's to send DTO 
+- Call API's to send a DTO 
   - May call API owned by Actor
   - May call API owned by different Actor  
 
