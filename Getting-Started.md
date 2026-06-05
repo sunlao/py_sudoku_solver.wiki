@@ -8,9 +8,6 @@
 brew install python@3.13
 brew install docker docker-buildx docker-compose kubectl kubectx
 brew install colima
-brew install postgresql
-brew install --cask dbeaver-community
-brew upgrade --cask dbeaver-community
 brew install --cask insomnia
 brew upgrade --cask insomnia
 ```
