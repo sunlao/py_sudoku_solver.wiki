@@ -5,7 +5,7 @@
 ## Install
 
 ```bash
-brew install python@3.13
+brew install python@3.11
 brew install docker docker-buildx docker-compose kubectl kubectx
 brew install colima
 brew install --cask insomnia
@@ -30,7 +30,7 @@ colima delete
 ## Virtual Environments
 
 ```shell
-python3.13 -m venv .venv
+python3.11 -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
 pip install -r requirements.txt
