@@ -13,8 +13,8 @@ The Controller manages the sudoku solver actor's lifecycle.
 - RBC Actor Status
 - Process update
 #### Static info
-association between actors and address
-association between actors, processes and healthy state
+- association between actors and address
+- association between actors, processes and healthy state
 ### Game
 ![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/GameActor.svg)
 #### Description
