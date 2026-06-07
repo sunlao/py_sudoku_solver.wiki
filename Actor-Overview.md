@@ -45,11 +45,12 @@ Behaviors allow the following actions that are orchestrated by Controller as nee
 - Get actor state
 - Set actor state
 - Transform DTO
-  - Receives and validates a DTO
-  - Creates a new DTO
-- Call API's to send a DTO 
-  - May call API owned by Actor
-  - May call API owned by different Actor  
+  - DTO's Are immutable
+  - Function Receives and validates a DTO on input
+  - Creates a new DTO on output
+- Send DTO to Actor API's 
+  - May send to API that owns behavior being processed
+  - May send to API owned by different Actor  
 
 ## State Transformer
 
