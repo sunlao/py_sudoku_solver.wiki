@@ -1,16 +1,20 @@
 ![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/Operationalizing.svg)
 
-This RI introduces opinions about how to operationalized an Actor-Model by creating a hierarchy for actors and introducing an actor like shape to administer the platform that a support engineer can interact with.
+This RI introduces opinions about how to operationalize an Actor-Model by creating a hierarchy for actors and introducing an actor-like shape to administer the platform that a support engineer can interact with.
 
 ## Domain Actor Hierarchy
 
-- Controller - Actor Lifespan
-- Actors - Task implementation 
+- Controller - actor lifecycle
+- Actors - task actors 
 
 ## Administrator
 
+- Creates an operational boundary at a platform level
 - Internally it follows a similar pattern to an actor
-- Behaviors are strictly focused on aggregating actor health and support information
-  - Does Not participate in domain logic
-  - reusable across any actor domain 
-- Violates actor purity by being providing API's and visualizations to Support engineers.
+- Behaviors are strictly focused on aggregating actor health and support actions
+  - Exclusively Operational focused (no domain logic or workflow)
+  - Reusable across any actor domain
+- Intentionally relaxes actor purity at the operational boundary 
+  - Provides APIs and visualizations for support engineers
+  - Is aware of actor health
+  - Can restart the Controller
