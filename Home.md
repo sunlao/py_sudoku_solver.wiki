@@ -8,7 +8,7 @@ Review the [Getting Started](https://github.com/sunlao/py_sudoku_solver/wiki/Get
 
 ## Why Actor Models
 
-Discussions of actor models often start with scale mythology: millions of actors, massive concurrency, distributed runtimes, and telecom war stories.
+Discussions of actor models often start with scale mythology: millions of actors, massive concurrency, distributed runtimes, and telecom war stories. 
 
 This RI takes a different path.
 
@@ -19,4 +19,19 @@ It focuses on why systems become hard to operationalize:
 - state
 - ownership
 
-Actor patterns matter because they force these concerns into explicit boundaries. State has an owner. Communication happens through messages. Behavior is isolated. Coordination emerges from well-defined participants rather than hidden orchestration state.
+Actor patterns matter because they force these concerns into explicit boundaries. State has an owner. Communication happens through messages. Behavior is isolated. Coordination emerges from well-defined participants rather than hidden orchestration state. This RI enforces delivery and ownership characteristics at the architectural level that contributes to the following:
+
+###Bugs Eliminated or Reduced
+
+- Shared state race conditions — each actor owns its state; no concurrent mutation.
+- Locking errors — avoids classes of deadlocks, livelocks, and priority inversion by eliminating shared mutable state.
+- Spooky action at a distance — state changes only through messages to the owning actor.
+- Hidden coupling — interactions occur through explicit message contracts rather than direct state access.
+- Orphaned ownership — every piece of state has a clearly defined owner.
+
+###Reliability and Safety Characteristics
+
+- Failure isolation — one actor failing does not corrupt another actor's state.
+- Explicit communication paths — all interactions occur through messages, not hidden side effects.
+- Clear ownership boundaries — responsibility for state and behavior is unambiguous.
+- Reduced coordination complexity — actors coordinate through messages rather than locks and shared state.
