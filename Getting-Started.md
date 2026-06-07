@@ -42,7 +42,6 @@ Locally this repo uses a `.env` file. See [README](https://github.com/sunlao/py_
 ## System Environment Variables
 
 ```bash
-export PYTHONPATH={path}/py_sudoku_solver/src:$PYTHONPATH
-export PYTHONPATH={path}/py_sudoku_solver/tests:$PYTHONPATH
-export ENV=dev
+export PYTHONPATH={local repo path}/py_sudoku_solver/src:$PYTHONPATH
+export PYTHONPATH={local repo path}/py_sudoku_solver/tests:$PYTHONPATH
 ```
