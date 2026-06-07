@@ -35,3 +35,6 @@ Actor patterns matter because they force these concerns into explicit boundaries
 - Explicit communication paths — all interactions occur through messages, not hidden side effects.
 - Clear ownership boundaries — responsibility for state and behavior is unambiguous.
 - Reduced coordination complexity — actors coordinate through messages rather than locks and shared state.
+- Natural audibility — immutable messages provide a write-ahead-log style history of system activity.
+- Replay and recovery — message histories can be replayed to reconstruct state, recover failures, and support debugging.
+- Idempotent processing — explicit message boundaries make duplicate detection and safe retries straightforward.
