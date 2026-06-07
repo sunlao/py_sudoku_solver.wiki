@@ -12,7 +12,7 @@ The Controller manages the sudoku solver actor's lifecycle.
 - Startup
 - RBC Actor Status
 - Process update
-#### Static information on startup
+#### Static info
 association between actors and address
 association between actors, processes and healthy state
 ### Game
@@ -22,7 +22,7 @@ The Game actor manages the game lifecycle and initializes RBC and Board actors.
 #### Message Spec
 - Start Gagem 
 - Cell Update
-#### Static information on startup
+#### Static info
 - controller address
 ### RBC
 ![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/RBCActor.svg)
@@ -38,7 +38,7 @@ The RBC actor manages one row, box, or column set.
 - Hidden Pair
 - Naked Triple
 - Hidden Triple
-#### Static information on startup
+#### Static info
 - association of RBC set to shared cells with other RBC Actors
 - controller address
 ### Board
@@ -60,6 +60,6 @@ The Board actor manages the board and runs algorithms that require board-level v
 - Unique Rectangle
 - Pointing Pair / Pointing Triple
 - Box-Line Reduction
-#### Static information on startup
+#### Static info
 - controller address
 
