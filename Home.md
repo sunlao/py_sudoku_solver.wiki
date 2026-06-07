@@ -21,7 +21,7 @@ It focuses on why systems become hard to operationalize:
 
 Actor patterns matter because they force these concerns into explicit boundaries. State has an owner. Communication happens through messages. Behavior is isolated. Coordination emerges from well-defined participants rather than hidden orchestration state. This RI enforces delivery and ownership characteristics at the architectural level that contributes to the following:
 
-###Bugs Eliminated or Reduced
+### Bugs Eliminated or Reduced
 
 - Shared state race conditions — each actor owns its state; no concurrent mutation.
 - Locking errors — avoids classes of deadlocks, livelocks, and priority inversion by eliminating shared mutable state.
@@ -29,7 +29,7 @@ Actor patterns matter because they force these concerns into explicit boundaries
 - Hidden coupling — interactions occur through explicit message contracts rather than direct state access.
 - Orphaned ownership — every piece of state has a clearly defined owner.
 
-###Reliability and Safety Characteristics
+### Reliability and Safety Characteristics
 
 - Failure isolation — one actor failing does not corrupt another actor's state.
 - Explicit communication paths — all interactions occur through messages, not hidden side effects.
