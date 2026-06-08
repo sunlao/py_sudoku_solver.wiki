@@ -7,6 +7,12 @@ This RI introduces opinions about how to operationalize an Actor-Model by creati
 - Controller - actor lifecycle
 - Actors - task actors 
 
+## External Side Effect Service
+
+- Non pure actor boundary for managing sides effects at the edge
+- Internally it follows a similar pattern to an actor
+- Reusable across domains
+
 ## Administrator
 
 - Creates an operational boundary at a platform level
