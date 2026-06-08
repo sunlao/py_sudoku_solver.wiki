@@ -9,14 +9,16 @@ This RI introduces opinions about how to operationalize an Actor-Model by creati
 
 ## External Side Effect Service
 
-- Non pure actor boundary for managing sides effects at the edge
+- Creates an operational boundary at a platform level for side effects
 - Internally it follows a similar pattern to an actor
 - Reusable across domains
+- Behaviors are strictly focused on serializing a side effect DTO to its corresponding connector and external system  
 
 ## Administrator
 
-- Creates an operational boundary at a platform level
+- Creates an operational boundary at a platform level for administration
 - Internally it follows a similar pattern to an actor
+- Reusable across domains
 - Behaviors are strictly focused on aggregating actor health and support actions
   - Exclusively Operational focused (no domain logic or workflow)
   - Reusable across any actor domain
