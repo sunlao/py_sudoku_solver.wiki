@@ -24,3 +24,8 @@ This RI introduces opinions about how to operationalize an Actor-Model by creati
   - Provides APIs and visualizations for support engineers
   - Is aware of actor health
   - Can restart the Controller
+
+## Observability
+
+- clear platform boundary between administration and observability
+
