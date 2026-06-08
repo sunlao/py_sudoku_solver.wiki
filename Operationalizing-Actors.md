@@ -1,4 +1,4 @@
-![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/Operationalizing.svg)
+![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/Operationalization.svg)
 
 This RI introduces opinions about how to operationalize an Actor-Model by creating a hierarchy for actors and introducing an actor-like shape to administer the platform that a support engineer can interact with.
 
