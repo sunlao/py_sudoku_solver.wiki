@@ -1,4 +1,4 @@
-## Welcome to the Sudoku Solver wiki!
+## Welcome to the Sudoku Solver wiki
 
 A pythonic multi-actor async event-driven Sudoku solver as a RI for actor patterns.
 
