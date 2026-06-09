@@ -1,6 +1,6 @@
 ![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/ActorOverview.svg)
 
-## Overview 
+## Overview
 
 This is an opinionated way to operationalize an actor. A pure actor needs the following:
 
@@ -14,12 +14,12 @@ This is an opinionated way to operationalize an actor. A pure actor needs the fo
 - Each API belongs to exactly one actor
 - Exactly one API per unique message that takes a semantically defined and validated immutable data transport object (DTO).
 - API's puts messages in the mailbox by enqueuing a DTO onto the queue
-- The API emits structured logs to observability service 
+- The API emits structured logs to observability service
 
 ## Mailbox
 
 - A mailbox is operationalized by an Async non blocking fifo message queue
-- DTO's are enqueued by API   
+- DTO's are enqueued by API
 - DTO's are dequeued by handler
 
 ## Handler
@@ -27,13 +27,13 @@ This is an opinionated way to operationalize an actor. A pure actor needs the fo
 - Dequeue DTO's from Mailbox
 - Responsible for routing valid DTO's to appropriate task
 - Manages retry logic for any failed task
-- Emits structured logs to observability service 
+- Emits structured logs to observability service
 
 ## Tasks
 
-### Controller 
+### Controller
 
-- receives and validates DTO 
+- receives and validates DTO
 - orchestrates behavior actions
 - send behavior response to handler
 
@@ -41,14 +41,14 @@ This is an opinionated way to operationalize an actor. A pure actor needs the fo
 
 Behaviors allow the following actions that are orchestrated by Controller as needed by the individual actor
 
-- Get static data 
+- Get static data
 - Get actor state
 - Set actor state
 - Transform DTO
   - DTO's Are immutable
   - Function Receives and validates a DTO on input
   - Creates a new DTO on output
-- Send DTO to Actor API's 
+- Send DTO to Actor API's
   - May send to API that owns behavior being processed
   - May send to API owned by different Actor  
 
