@@ -31,7 +31,7 @@ This is an opinionated way to operationalize an actor. A pure actor needs the fo
 
 ## Tasks
 
-### Controller
+### Director
 
 - receives and validates DTO
 - orchestrates behavior actions
