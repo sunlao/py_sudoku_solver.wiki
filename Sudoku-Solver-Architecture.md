@@ -1,10 +1,10 @@
 # Overview
 
-This is a pragmatic Pythonic actor implementation that makes an intentional deployment compromise to runs all actors in one containerized API service.
+This is a pragmatic Pythonic actor implementation that makes an intentional deployment compromise to run all actors in one containerized API service.
 
-The same actor model could be deployed as one container per actor, or as a collection of actors per container, depending on deployment preference.
+The same actor model could be deployed as one container per actor, or subset of actors in a container, depending on deployment preference.
 
-In the current PSS topology, message are logically partitioned by actor:behavior even though the runtime is co-located.
+Messages and state are always logically partitioned by actor:behavior even when the actors are co-located.
 
 ![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/PythonArchitecture.svg)
 
