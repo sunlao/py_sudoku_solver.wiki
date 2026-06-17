@@ -4,11 +4,10 @@
 
 This is an opinionated way to operationalize an actor. A pure actor needs the following:
 
-- An address used to receive messages
-- A mailbox used to process messages sequentially
-- Behaviors that define how messages are handled
-- Locally owned state that is exclusive to the actor
-- Static Data helper provides read only yml config data to Handler and Tasks
+- An address to receive messages
+- A mailbox to process messages sequentially
+- Behaviors that implement how messages are handled
+- Locally owned state that is exclusive available only to the actor
 
 ## Actor Address
 
