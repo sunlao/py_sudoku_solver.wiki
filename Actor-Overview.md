@@ -20,8 +20,8 @@ This is an opinionated way to operationalize an actor. A pure actor needs the fo
 ## Mailbox
 
 - A mailbox is operationalized by an Async non blocking fifo message queue
-- DTO's are enqueued by API
-- DTO's are dequeued by handler
+- Messages are enqueued by the API
+- Messages are dequeued by the handler
 
 ## Handler
 
