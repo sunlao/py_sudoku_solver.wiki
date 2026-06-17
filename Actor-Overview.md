@@ -8,6 +8,7 @@ This is an opinionated way to operationalize an actor. A pure actor needs the fo
 - A mailbox used to process messages sequentially
 - Behaviors that define how messages are handled
 - Locally owned state that is exclusive to the actor
+- Static Data helper provides read only yml config data to Handler and Tasks
 
 ## Actor Address
 
