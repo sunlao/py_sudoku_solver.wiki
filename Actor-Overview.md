@@ -12,9 +12,9 @@ This is an opinionated way to operationalize an actor. A pure actor needs the fo
 
 ## Actor Address
 
-- Each API belongs to exactly one actor:behavior 
-- Exactly one API per unique message that takes a semantically defined and validated immutable data transport object (DTO).
-- API's puts messages in the mailbox by enqueuing a DTO onto the queue
+- Each actor:behavior has exactly one address that is associated to exactly one API and receives exactly one message.
+- A Messages is a semantically defined and validated immutable data transport object (DTO) that contain metadata and composable immutable content.
+- API's are responsible for delivering messages to the mailbox by enqueuing a DTO onto the queue
 - The API emits structured logs to observability service
 
 ## Mailbox
