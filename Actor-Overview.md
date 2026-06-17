@@ -19,27 +19,30 @@ This is an opinionated way to operationalize an actor. A pure actor needs the fo
 ## Mailbox
 
 - A mailbox is operationalized by an Async non blocking fifo message queue
-- Messages are enqueued by the API
-- Messages are dequeued by the handler
+- Messages are exclusively enqueued by the API
+- Messages are exclusively dequeued by the handler
 
 ## Handler
 
-- Dequeue DTO's from Mailbox
-- Responsible for dynamically routing valid DTO's to appropriate task
+- Dequeue messages from Mailbox
+- Responsible for dynamically routing valid messages to the task director 
 - Manages retry logic for any failed task
 - Emits structured logs to observability service
 
 ## Tasks
 
+Each task is associated to exactly one actor behavior. 
+
 ### Director
 
-- receives and validates DTO
+- the exclusive public method for the task
+- receives and validates messages
 - orchestrates behavior actions
 - send behavior response to handler
 
 ### Behavior
 
-Behaviors perform the following actions that are orchestrated by Controller as needed by the individual actor
+Behaviors perform the following actions that are orchestrated by director
 
 - Get static data
 - Get actor state
