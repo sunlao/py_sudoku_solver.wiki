@@ -7,4 +7,3 @@ The same actor model could be deployed as one container per actor, or subset of 
 Messages and state are always logically partitioned by actor:behavior even when the actors are co-located.
 
 ![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/PythonArchitecture.svg)
-
