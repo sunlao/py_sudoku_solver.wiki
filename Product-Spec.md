@@ -21,8 +21,7 @@ The Controller manages the domain actor's lifecycle. Recieves update messages fr
 
 #### Static info
 
-- association between actors and address
-- association between actors, processes and healthy state
+- List of actors with attributes and the associated cell id's for RBC acttors
 
 ### Game
 
