@@ -30,13 +30,12 @@ pycodestyle src tests
 ```
 
 The goal is to maintain [PEP 8](https://www.python.org/dev/peps/pep-0008/) compliance and Python best practices.
-We use [Make](https://opensource.com/article/18/8/what-how-makefile) to orchestrate CI execution in GitHub Actions.
-GitHub Actions will automatically apply any `black` formatting changes as part of a run.
 
 ## Tests
 
 - Tests are stored in `tests/pytest/`
 - Fixtures supporting tox tests are stored in `tests/fixtures/`
+- Fixtures are configured with `tests/conftest.py`
 
 [Fixtures](https://docs.pytest.org/en/latest/fixture.html) are reusable pytest components.
 
