@@ -12,13 +12,12 @@ This provides a working reference implementation demonstrating FIFO queue-based 
 
 #### Description
 
-The Controller manages the sudoku solver actor's lifecycle.
+The Controller manages the domain actor's lifecycle. Recieves update messages from domain actors and pushes them to the framework administrator.
 
 #### Message Spec
 
-- Startup
-- RBC Actor Status
-- Process update
+- Start-up
+- Update Domain Actor Status
 
 #### Static info
 
