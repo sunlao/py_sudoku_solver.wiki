@@ -12,6 +12,7 @@ linting, code style, formatting, coverage reporting, and safety checks.
 ```shell
 make test-build
 make test
+make test-po
 make test-po args="-- -k {args}"
 ```
 
