@@ -19,6 +19,10 @@ It focuses on why systems become hard to operationalize:
 
 Actor patterns matter because they force these concerns into explicit boundaries. State has an owner. Communication happens through messages. Behavior is isolated. Coordination emerges from well-defined participants rather than hidden orchestration state. This RI enforces delivery and ownership characteristics at the architectural level that contributes to the following:
 
+### Policy Enforcement 
+
+- AI and other dynamic meta-programming systems need safe boundaries to act with in
+
 ### Bugs Eliminated or Reduced
 
 - Shared state race conditions — each actor owns its state; no concurrent mutation.
