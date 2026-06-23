@@ -17,7 +17,7 @@ It focuses on why systems become hard to operationalize:
 - state
 - ownership
 
-Actor patterns matter because they force these concerns into explicit boundaries. State has an owner. Communication happens through messages. Behavior is isolated. Coordination emerges from well-defined participants rather than hidden orchestration state. This RI enforces delivery and ownership characteristics at the architectural level that contributes to the following:
+Actor patterns matter because they force these concerns into explicit boundaries. State has an owner. Communication happens through messages. Behavior is isolated. Side effects are explicitly controlled. Coordination emerges from well-defined participants rather than hidden orchestration state. This RI enforces delivery and ownership characteristics at the architectural level that contributes to the following:
 
 ### Policy Enforcement 
 
