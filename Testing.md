@@ -13,7 +13,7 @@ linting, code style, formatting, coverage reporting, and safety checks.
 make test-build
 make test
 make test-po
-make test-po args="-- -k {args}"
+make test-po arg="-- -k {args}"
 ```
 
 _**GitHub Actions uses the same test container service.**_
