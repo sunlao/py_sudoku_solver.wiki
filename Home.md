@@ -21,7 +21,7 @@ Actor patterns matter because they force these concerns into explicit boundaries
 
 ### Policy Enforcement 
 
-- AI and other dynamic meta-programming systems need safe boundaries to act with in
+- AI and other dynamic meta-programming systems need safe boundaries that can act as a  control plane with policy enforcement
 
 ### Bugs Eliminated or Reduced
 
