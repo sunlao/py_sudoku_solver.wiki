@@ -10,6 +10,7 @@ This RI introduces opinions about how to operationalize an Actor-Model by creati
 ## External Side Effect Service
 
 - Creates an operational boundary at a platform level for side effects
+- unlocks policy enforcement for mapping domain actor behavior to allowed side effect actions.
 - Internally it follows a similar pattern to an actor
 - Reusable across domains
 - Behaviors are strictly focused on serializing a side effect DTO to its corresponding connector and external system interface
