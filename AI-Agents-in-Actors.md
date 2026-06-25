@@ -8,22 +8,19 @@ AI agent safety enforced through architectural invariants.
 
 Controller Actor
 
-- issue control tokens for actor message delivery
-- associate actor behavior/process state with issued tokens
-- expose validation behavior for token checks
-- update token ledger as messages are issued, accepted, rejected, or expired
+- issue control tokens for messages
+- persist tokens with messsages in actor behavior state 
+- new behavior for message token validation
 
 Side Effect Service
 
-- require valid Controller-issued tokens before executing side-effect behavior
-- reject/ignore messages without valid tokens
-- keep side effects mapped to approved actor behavior policy
+- validate message token
 
 Administrator
  - detect invalid actor state
 
 Actor Container Boundary
 
-- enforce external constraints at the container/runtime level
-- receive only through assigned address
-- send only to approved actor addresses
+- allow only valid messages in
+- allow only valid messages out
+- block all other side effects behaviors
