@@ -12,6 +12,7 @@ This RI takes a different path.
 
 It focuses on why systems become hard to operationalize:
 
+- policy enforcement
 - complexity
 - composition
 - state
