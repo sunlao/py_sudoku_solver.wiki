@@ -2,9 +2,9 @@ This RI prioritizes functional and behavioral assertions exercised through worki
 Tests run inside a dedicated test container service, ensuring behavior is verified against real interfaces,
 dependencies, and environment variables. We use [pytest](https://docs.pytest.org/en/latest/getting-started.html)
 and [tox](https://tox.readthedocs.io/en/latest/) to manage testing. In addition, tox handles
-linting, code style, formatting, coverage reporting, and safety checks.
+linting, code style, formatting, coverage reporting, and safety checks.  Commands support the following
 
-- Build the test image before the first run or **_after updating_** `tox.ini`
+- Build the test image as needed i.e. **_after updating_** `tox.ini`
 - Run the full tox test suite
 - Run just pytest
 - Run just pytest with positional arguments
