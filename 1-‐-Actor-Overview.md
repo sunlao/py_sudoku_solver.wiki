@@ -1,4 +1,4 @@
-![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/ActorOverview.svg)
+![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/ActorOvervie.svg)
 
 ## Overview
 
