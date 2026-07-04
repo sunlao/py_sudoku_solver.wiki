@@ -47,6 +47,7 @@ A Task encapsulates a behavior. Each task is associated to exactly one behavior.
 - receives and validates messages
 - orchestrates behavior actions
 - send behavior response to handler
+- implements telemetry
 
 ### Behavior
 
