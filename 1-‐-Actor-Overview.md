@@ -13,6 +13,8 @@ Actors can only send and receive messages. All actors behave the same regardless
 
 ## Actor Address
 
+The API lives and is made available by the actor runtime on 
+
 - Each actor:behavior has exactly one address that is associated to exactly one API and receives exactly one message.
 - A Messages is a semantically defined and validated immutable data transport object (DTO) that contains metadata and composable immutable content.
 - API's are responsible for delivering messages to the mailbox by enqueuing a DTO onto the queue
@@ -20,20 +22,24 @@ Actors can only send and receive messages. All actors behave the same regardless
 
 ## Mailbox
 
+The mailbox is started by the actor runtime
+
 - A mailbox is operationalized by an Async non blocking fifo message queue
 - Messages are exclusively enqueued by the API
 - Messages are exclusively dequeued by the handler
 
-## Handler
+### Handler
+
+The actor runtime starts a handler to
 
 - Dequeue messages from Mailbox
 - Responsible for dynamically routing valid messages to the task director 
 - Manages retry logic for any failed task
 - Emits structured logs to observability service
 
-## Tasks
+## Tasks 
 
-Each task is associated to exactly one actor behavior. 
+A Task encapsulates a behavior. Each task is associated to exactly one behavior. Tasks are executed on the actor runtime.
 
 ### Director
 
@@ -57,9 +63,9 @@ Behaviors perform the following actions that are orchestrated by director
   - May send to API that owns behavior being processed
   - May send to API owned by different Actor  
 
-## State Transformer
+### State Transformer
 
-Manages ephemeral Actor State and caching
+Actor runtime capability to manages ephemeral Actor State and caching
 
-- Set Actor State by Caching a validated DTO
-- Get Actor State by returning Cached DTO
+- Set Actor State by Caching
+- Get Actor State by returning
