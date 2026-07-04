@@ -2,12 +2,14 @@
 
 ## Overview
 
-This is an opinionated way to operationalize an actor. A pure actor needs the following:
+This is an opinionated way to operationalize an actor. A pure actor only needs the following:
 
 - An address to receive messages
 - A mailbox to process messages sequentially
 - Behaviors that implement how messages are handled
 - Locally owned state that is exclusive available only to the actor
+
+Actors can only send and receive messages. All actors behave the same regardless of domain or industry except for their behavior.
 
 ## Actor Address
 
