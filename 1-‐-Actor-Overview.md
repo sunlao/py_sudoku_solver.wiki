@@ -50,10 +50,10 @@ A Task encapsulates a behavior. Each task is associated to exactly one behavior.
 
 ### Behavior
 
-Behaviors perform the following actions that are orchestrated by director
+Bespoke domain logic exclusive to an actor. Behaviors perform the following actions that are orchestrated by director
 
-- Get static data
-- Get actor state
+- Get static data (yml config data unique to actor)
+- Get actor state 
 - Set actor state
 - Transform DTO
   - DTO's Are immutable
@@ -67,5 +67,5 @@ Behaviors perform the following actions that are orchestrated by director
 
 Actor runtime capability to manages ephemeral Actor State and caching
 
-- Set Actor State by Caching
-- Get Actor State by returning
+- Set Actor State by Caching the DTO
+- Get Actor State by returning the cached DTO
