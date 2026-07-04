@@ -63,7 +63,7 @@ Bespoke domain logic exclusive to an actor. Behaviors perform the following acti
   - May send to API that owns behavior being processed
   - May send to API owned by different Actor  
 
-### State Transformer
+## State
 
 Actor runtime capability to manages ephemeral Actor State and caching
 
