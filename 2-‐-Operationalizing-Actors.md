@@ -1,6 +1,6 @@
 ![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/Operationalization.svg)
 
-This RI introduces opinions about how to operationalize an Actor-Model by creating a hierarchy for actors and introducing an actor-like shape to administer the platform that a support engineer can interact with.
+This RI introduces opinions about how to operationalize an Actor-Model by creating a domain actor hierarchy for actors and introducing two domain agnostic actor-like shapes. In addition it shows explicitly how to interact with observability.
 
 ## Domain Actor Hierarchy
 
