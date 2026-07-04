@@ -52,9 +52,9 @@ A Task encapsulates a behavior. Each task is associated to exactly one behavior.
 
 Bespoke domain logic exclusive to an actor. Behaviors perform the following actions that are orchestrated by director
 
-- Get static data (yml config data unique to actor)
-- Get actor state 
+- Get static data unique to actor
 - Set actor state
+- Get actor state 
 - Transform DTO
   - DTO's Are immutable
   - Function Receives and validates a DTO on input
