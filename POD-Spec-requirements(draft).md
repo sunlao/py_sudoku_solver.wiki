@@ -1,4 +1,4 @@
-A PodPreset-like immutable specification enforced at admission time. Here's the single source of truth for an agent pod:
+A draft of what a PodPreset-like immutable specification enforced at admission time might look like
 
 ---
 
