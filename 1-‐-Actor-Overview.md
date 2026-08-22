@@ -33,7 +33,7 @@ The mailbox is started by the actor runtime
 The actor runtime starts a handler to
 
 - Dequeue messages from Mailbox
-- Responsible for dynamically routing valid messages to the task director 
+- Responsible for dynamically routing valid messages to the task director
 - Manages retry logic for any failed task
 - Emits structured logs to observability service
 
