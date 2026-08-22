@@ -2,7 +2,7 @@
 
 AI agent safety enforced through architectural invariants.
 
-![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/AIAgentActors.svg)
+![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/diagrams/AIAgentActors.svg)
 
 ## RI changes for AI Agents
 
