@@ -10,7 +10,7 @@ Demonstrate the actor model by implementing domain logic to solve sudoku puzzles
 
 #### Description
 
-The Controller manages the domain actor's lifecycle. Recieves update messages from domain actors and pushes them to the framework administrator.
+The Controller manages the domain actor's lifecycle. Receives update messages from domain actors and pushes them to the framework administrator.
 
 #### Message Spec
 
@@ -19,7 +19,7 @@ The Controller manages the domain actor's lifecycle. Recieves update messages fr
 
 #### Static info
 
-- List of actors with attributes and the associated cell id's for RBC acttors
+- List of actors with attributes and the associated cell id's for RBC actors
 
 ### Game
 
@@ -31,7 +31,7 @@ The Game actor manages the game lifecycle.
 
 #### Message Spec
 
-- Start - set game state 
+- Start - set game state
 - Cell - Update board by cell and evaluate state
 
 ### RBC
