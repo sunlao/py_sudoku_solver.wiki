@@ -34,10 +34,6 @@ The Game actor manages the game lifecycle.
 - Start - set game state 
 - Cell - Update board by cell and evaluate state
 
-#### Static info
-
-- controller address
-
 ### RBC
 
 ![alt](https://github.com/sunlao/py_sudoku_solver/blob/main/docs/diagrams/RBCActor.svg)
