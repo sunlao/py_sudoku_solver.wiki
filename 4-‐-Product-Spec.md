@@ -27,12 +27,12 @@ The Controller manages the domain actor's lifecycle. Recieves update messages fr
 
 #### Description
 
-The Game actor manages the game lifecycle and initializes RBC and Board actors.
+The Game actor manages the game lifecycle.
 
 #### Message Spec
 
-- Start Gagem
-- Cell Update
+- Start - set game state 
+- Cell - Update board by cell and evaluate state
 
 #### Static info
 
