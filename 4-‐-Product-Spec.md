@@ -86,7 +86,3 @@ The Board actor manages the board and runs algorithms that require board-level v
 - Unique Rectangle
 - Pointing Pair / Pointing Triple
 - Box-Line Reduction
-
-#### Static info
-
-- controller address
